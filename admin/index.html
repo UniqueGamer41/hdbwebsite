@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Admin</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/admin.css" />
+  </head>
+  <body>
+    <form class="login" hidden>
+      <h1>Admin</h1>
+      <label for="passcode">Passcode</label>
+      <input id="passcode" type="password" autocomplete="current-password" required />
+      <p class="form-error" role="alert"></p>
+      <button class="btn btn-wide">Open</button>
+    </form>
+
+    <div class="panel" hidden>
+      <header>
+        <h1>Mahirah’s night</h1>
+        <nav><a href="/" target="_blank" rel="noopener">View the site</a><button class="btn-text" type="button" data-logout>Log out</button></nav>
+      </header>
+      <p class="notice" role="status"></p>
+
+      <section aria-labelledby="s-access">
+        <h2 id="s-access">Who can see it and who can write</h2>
+        <div class="row">
+          <label class="switch"><input type="checkbox" role="switch" data-setting="wishesOpen" /><span><b>Visitors can add wishes</b>Turn this off to hide the “Add your wish” button and stop new ones.</span></label>
+        </div>
+        <div class="row">
+          <label class="switch"><input type="checkbox" role="switch" data-setting="reviewFirst" /><span><b>Check wishes before they appear</b>New wishes stay hidden until you press Show.</span></label>
+        </div>
+        <div class="row">
+          <label class="switch"><input type="checkbox" role="switch" data-setting="siteLocked" /><span><b>Ask visitors for a password</b>Nobody sees the site until they enter it.</span></label>
+          <form class="inline" data-password>
+            <label for="site-password" data-password-label>Visitor password</label>
+            <div><input id="site-password" type="text" autocomplete="off" maxlength="200" minlength="4" required /><button class="btn">Save password</button></div>
+            <p class="hint" data-password-hint></p>
+          </form>
+        </div>
+      </section>
+
+      <section aria-labelledby="s-song">
+        <h2 id="s-song">Background song</h2>
+        <p class="hint" data-song-now></p>
+        <form class="inline" data-song>
+          <label for="song-url">Spotify, YouTube or audio link</label>
+          <div><input id="song-url" type="url" placeholder="https://open.spotify.com/track/…" /><button class="btn">Save song</button></div>
+        </form>
+        <div class="actions">
+          <label class="btn-line" for="song-file">Upload an MP3 instead</label><input id="song-file" class="sr-only" type="file" accept="audio/mpeg,audio/mp4,.mp3,.m4a" />
+          <button class="btn-text" type="button" data-song-clear>Remove song</button>
+        </div>
+        <p class="hint">Spotify plays the full song only for people logged in to Spotify in that browser. Everyone else hears a short preview. An uploaded MP3 plays in full for everyone.</p>
+      </section>
+
+      <section aria-labelledby="s-photos">
+        <div class="section-head"><h2 id="s-photos">Photos and videos of Mahirah</h2><label class="btn" for="gallery-files">Add photos or videos</label><input id="gallery-files" class="sr-only" type="file" accept="image/*,video/mp4,video/quicktime,video/webm" multiple /></div>
+        <p class="hint">Photos go in the sideways gallery, in this order. Videos go on the big screen. Add as many as you like.</p>
+        <ul class="gallery"></ul>
+      </section>
+
+      <section aria-labelledby="s-wishes">
+        <h2 id="s-wishes">Wishes <span data-count></span></h2>
+        <ul class="wish-list"></ul>
+      </section>
+    </div>
+
+    <dialog class="confirm"><p></p><div><button class="btn-line" value="no">Keep it</button><button class="btn" value="yes">Delete</button></div></dialog>
+    <script type="module" src="/src/admin.ts"></script>
+  </body>
+</html>

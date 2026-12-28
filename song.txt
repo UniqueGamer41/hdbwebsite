@@ -1,0 +1,10 @@
+# Background song
+#
+# Paste one link on the last line of this file. These all work:
+#   Spotify   https://open.spotify.com/track/...
+#   YouTube   https://www.youtube.com/watch?v=...
+#   Audio     https://example.com/song.mp3   (or drop song.mp3 in /public and write /song.mp3)
+#
+# Leave it empty to play soft monsoon rain instead.
+# A song chosen on the /admin page is used before the one in this file.
+

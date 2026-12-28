@@ -1,0 +1,53 @@
+@import '@fontsource/rosarivo/400.css';
+@import '@fontsource/rosarivo/400-italic.css';
+@import '@fontsource/alegreya-sans/400.css';
+@import '@fontsource/alegreya-sans/700.css';
+
+:root {
+  --ink: #08090d;
+  --night: #10141b;
+  --raise: #171c25;
+  --line: #333d49;
+  --moon: #e8ecef;
+  --mist: #b0bac4;
+  --rose: #e8a9a1;
+  --rose-ink: #210f10;
+  --display: Rosarivo, 'Bodoni 72', Didot, Georgia, serif;
+  --body: 'Alegreya Sans', Optima, Candara, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+body { background: var(--ink); color: var(--moon); font: 1.125rem/1.55 var(--body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+p { text-wrap: pretty; }
+img, video { display: block; max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--rose); outline-offset: 4px; }
+
+button { font: inherit; color: inherit; cursor: pointer; }
+.btn {
+  border: 0; border-radius: 999px; padding: 0.85rem 1.6rem; background: var(--rose); color: var(--rose-ink);
+  font-weight: 700; line-height: 1.2; transition: background 0.3s, transform 0.5s var(--ease);
+}
+.btn:hover { background: #f2c4bd; }
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.6; cursor: default; }
+.btn-small { padding: 0.6rem 1.15rem; font-size: 1rem; }
+.btn-wide { width: 100%; }
+.btn-text { background: none; border: 0; padding: 0.85rem 0.5rem; color: var(--moon); text-decoration: underline; text-decoration-color: #ffffff55; text-underline-offset: 0.35em; }
+.btn-text:hover { text-decoration-color: var(--rose); }
+.icon-btn { width: 2.75rem; height: 2.75rem; flex: none; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--raise); }
+.icon-btn:hover { background: #252d39; }
+.icon-btn svg { width: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+label { display: block; margin-bottom: 0.35rem; color: var(--mist); }
+input:not([type='file'], [type='checkbox']), textarea {
+  width: 100%; font: inherit; color: inherit; background: var(--ink); border: 1px solid var(--line); border-radius: 0.7rem; padding: 0.75rem 0.95rem;
+}
+textarea { resize: vertical; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.form-error { color: #f6b8af; }
+.form-error:empty { display: none; }

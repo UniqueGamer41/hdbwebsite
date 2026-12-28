@@ -1,0 +1,29 @@
+{
+  "name": "mahirah-birthday",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^6.0.0",
+    "@fontsource/alegreya-sans": "^6.0.1",
+    "@fontsource/aref-ruqaa": "^6.0.0",
+    "@fontsource/rosarivo": "^6.0.0",
+    "@netlify/blobs": "^11.1.15",
+    "@netlify/database": "^2.0.6",
+    "drizzle-orm": "^1.0.0-beta.22",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32"
+  },
+  "devDependencies": {
+    "@netlify/edge-functions": "^5.1.1",
+    "@netlify/functions": "^7.1.1",
+    "@types/node": "^26.6.12",
+    "drizzle-kit": "^1.0.0-beta.22",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

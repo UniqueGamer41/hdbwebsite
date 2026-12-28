@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Happy birthday, Mahirah</title>
+    <meta name="description" content="One monsoon night, from midnight to sunrise, for Mahirah’s birthday on the 28th of December." />
+    <meta name="theme-color" content="#08090d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Happy birthday, Mahirah" />
+    <meta property="og:description" content="Open the night, and leave her a wish." />
+    <meta property="og:image" content="https://birthday-website-cef8b8.netlify.app/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="/art/valley.webp" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="is-closed">
+    <div class="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+      <div class="intro-inner">
+        <div data-eyes></div>
+        <p id="intro-title" class="intro-title">It’s midnight. Someone is awake.</p>
+        <div class="intro-actions">
+          <button class="btn" type="button" data-open="sound">Open the night</button>
+          <button class="btn-text" type="button" data-open="quiet">Open without sound</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sky" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="stars stars-b"></div>
+      <div class="dawn"></div>
+    </div>
+    <canvas class="weather" aria-hidden="true"></canvas>
+    <div class="flash" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <p class="clock" aria-hidden="true"><i class="clock-moon"></i><span data-clock>12:00 am</span></p>
+      <button class="btn btn-small" type="button" data-add-wish hidden>Add your wish</button>
+    </header>
+
+    <main>
+      <section class="hero" data-rain="0.55" data-stars="0.15">
+        <div class="stage">
+          <img class="hero-moon" src="/art/moon.webp" alt="" width="294" height="294" />
+          <div class="hero-land"><img src="/art/valley.webp" alt="" width="1344" height="756" fetchpriority="high" /></div>
+          <h1 class="hero-title"><span class="hero-hb">Happy birthday</span> <span class="hero-name" data-letters>Mahirah</span></h1>
+          <div class="hero-land hero-mist" aria-hidden="true"><img src="/art/valley.webp" alt="" width="1344" height="756" /></div>
+          <p class="hero-line">It’s the 28th of December, <br />and this whole night is yours.</p>
+        </div>
+      </section>
+
+      <section class="cake" data-rain="0.12" data-stars="0.3">
+        <div class="stage">
+          <img class="bloom bloom-rose" src="/art/rose.webp" alt="" width="350" height="440" />
+          <img class="bloom bloom-jasmine" src="/art/jasmine.webp" alt="" width="260" height="405" />
+          <img class="bloom bloom-peony" src="/art/peony.webp" alt="" width="320" height="437" />
+          <img class="bloom bloom-almond" src="/art/almond.webp" alt="" width="270" height="410" />
+          <div class="cake-glow" aria-hidden="true"></div>
+          <div class="cake-body">
+            <img src="/art/cake.webp" alt="A three-tier black birthday cake covered in roses and jasmine, with five candles" width="560" height="910" />
+            <div class="flames" aria-hidden="true"></div>
+          </div>
+          <div class="cake-copy">
+            <h2>Close your eyes. <br />Make a wish.</h2>
+            <p data-cake-line>Take your time. The candles will wait.</p>
+            <button class="btn" type="button" data-blow>Blow out the candles</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement" data-rain="0.35" data-stars="0.4">
+        <h2 data-scrub>If a night were made only of the things you love, it would go something like this.</h2>
+      </section>
+
+      <section class="loves" aria-label="Things Mahirah loves">
+        <div class="stage">
+          <div class="void" aria-hidden="true"></div>
+          <div class="love love-mountains" aria-hidden="true"><img src="/art/valley.webp" alt="" width="1344" height="756" loading="lazy" /></div>
+          <img class="love love-moon" src="/art/moon.webp" alt="" width="294" height="294" />
+          <img class="love love-cat" src="/art/cat.webp" alt="" width="391" height="400" />
+          <img class="love love-panipuri" src="/art/panipuri.webp" alt="" width="390" height="250" />
+          <div class="love love-tea" aria-hidden="true"><i class="steam"></i><i class="steam"></i><i class="steam"></i><img src="/art/chai.webp" alt="" width="220" height="300" /></div>
+          <div class="love love-eyes" data-eyes></div>
+
+          <div class="beat beat-left"><h3>Cats</h3><p>One has already found its way in. It lives here now.</p></div>
+          <div class="beat beat-center"><h3>Monsoon</h3><p>The window open, the lights off, the whole sky coming down.</p></div>
+          <div class="beat beat-center beat-black"><h3>Black</h3><p>Your colour. Nothing else ever needed to match.</p></div>
+          <div class="beat beat-right"><h3>Pani puri</h3><p>One more plate. And then the one after that.</p></div>
+          <div class="beat beat-right"><h3>Tea</h3><p>There’s no wrong hour for it. This one is perfect.</p></div>
+          <div class="beat beat-top"><h3>Mountains</h3><p>Always there, always quiet, always worth the climb.</p></div>
+          <div class="beat beat-left"><h3>Nights</h3><p>When everyone is asleep and the world is finally yours.</p></div>
+        </div>
+      </section>
+
+      <section class="moments" data-rain="0.1" data-stars="0.7" aria-labelledby="moments-title">
+        <div class="stage">
+          <div class="track">
+            <div class="track-title"><h2 id="moments-title">Moments of you</h2><p>The ones worth keeping.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="film" data-rain="0" data-stars="0.7" aria-labelledby="film-title">
+        <div class="film-pin">
+          <h2 id="film-title">Press play.<br />They have something to say.</h2>
+          <div class="screen"></div>
+        </div>
+        <div class="reel" hidden></div>
+      </section>
+
+      <section class="wishes" id="wishes" data-rain="0.18" data-stars="0.5" aria-labelledby="wishes-title">
+        <img class="peek peek-tea" src="/art/chai.webp" alt="" width="220" height="300" loading="lazy" />
+        <img class="peek peek-panipuri" src="/art/panipuri.webp" alt="" width="390" height="250" loading="lazy" />
+        <img class="peek peek-jasmine" src="/art/jasmine.webp" alt="" width="260" height="405" loading="lazy" />
+        <div class="wishes-head">
+          <h2 id="wishes-title">Everyone who loves you, in one place.</h2>
+          <div>
+            <p data-wish-count></p>
+            <button class="btn" type="button" data-add-wish hidden>Add your wish</button>
+          </div>
+        </div>
+        <div class="wall"></div>
+        <div class="wall-more"><button class="btn-text" type="button" data-more hidden>Show more wishes</button></div>
+      </section>
+
+      <section class="statement statement-dua" data-rain="0.05" data-stars="1">
+        <h2 data-scrub>May Allah grant all your wishes this year.</h2>
+      </section>
+
+      <section class="duas" data-rain="0" data-stars="0.2" aria-label="Wishes for the year ahead">
+        <div class="stage">
+          <article class="dua dua-doctor">
+            <img src="/art/doctor.webp" alt="A white coat and stethoscope hanging by a rainy window at night" width="1344" height="756" loading="lazy" />
+            <div class="dua-copy"><h3>Dr. Mahirah</h3><p>May Allah open every door on the way there, and put healing in your hands.</p><p class="dua-note"><span lang="ar" dir="rtl">ماهرة</span> In Arabic, your name means skilled. It already suits the coat.</p></div>
+          </article>
+          <article class="dua dua-horse">
+            <img src="/art/horse.webp" alt="A black horse standing in a misty meadow" width="1344" height="756" loading="lazy" />
+            <div class="dua-copy"><h3>A horse of your own</h3><p>May He give you open fields, slow mornings, and a horse that knows your voice.</p></div>
+          </article>
+          <article class="dua dua-kashmir">
+            <img src="/art/kashmir.webp" alt="A shikara resting on Dal Lake before sunrise" width="1344" height="756" loading="lazy" />
+            <div class="dua-copy"><h3>Kashmir, for real</h3><p>May you see Dal Lake before the sun does, with a warm cup in your hands and nowhere else to be.</p></div>
+          </article>
+          <article class="dua dua-hajj">
+            <img src="/art/hajj.webp" alt="Pilgrims circling the Kaaba before dawn" width="1344" height="756" loading="lazy" />
+            <div class="dua-copy"><h3>Labbaik</h3><p>May He call you to His House, accept your Hajj, and send you home with every dua answered.</p>
+              <div class="ameen"><button class="btn" type="button" data-ameen>Say Ameen</button><span data-ameen-count role="status"></span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="morning" data-rain="0" data-stars="0" data-petals>
+        <div class="morning-inner">
+          <h2>The sun is up, <br />and it’s still your day.</h2>
+          <div class="morning-actions">
+            <button class="btn" type="button" data-add-wish hidden>Add your wish</button>
+            <button class="btn-text" type="button" data-again>Watch the night again</button>
+          </div>
+        </div>
+        <img class="morning-cat" src="/art/cat-dawn.webp" alt="" width="391" height="400" loading="lazy" />
+        <footer><p class="signature">Mahirah</p><p>28th December</p></footer>
+      </section>
+    </main>
+
+    <div class="dock">
+      <div class="player" data-player><div data-player-slot></div></div>
+      <button class="dock-btn" type="button" data-sound aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-sound-label>Sound off</span></button>
+      <button class="dock-btn dock-show" type="button" data-show-player aria-expanded="false" hidden>Show player</button>
+    </div>
+
+    <dialog class="sheet" data-wish-dialog aria-labelledby="sheet-title">
+      <form novalidate>
+        <div class="sheet-head"><h2 id="sheet-title">Write to Mahirah</h2><button class="icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg></button></div>
+        <label for="w-name">Your name</label>
+        <input id="w-name" name="name" maxlength="60" autocomplete="name" required />
+        <label for="w-message">Your wish</label>
+        <textarea id="w-message" name="message" rows="5" maxlength="1500" required></textarea>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <label class="drop" for="w-files"><strong>Add photos or a video</strong><span>Optional. Up to 6 files, videos up to 80 MB.</span></label>
+        <input id="w-files" class="sr-only" type="file" accept="image/*,video/mp4,video/quicktime,video/webm" multiple />
+        <ul class="picked"></ul>
+        <p class="form-error" role="alert"></p>
+        <button class="btn btn-wide" type="submit">Send your wish</button>
+      </form>
+      <div class="sent" hidden><h2 data-sent-title tabindex="-1"></h2><p data-sent-text></p><button class="btn" type="button" data-close>Back to the night</button></div>
+    </dialog>
+
+    <dialog class="lightbox" aria-label="Photo">
+      <figure><img alt="" /><figcaption></figcaption></figure>
+      <button class="icon-btn lb-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+      <button class="icon-btn lb-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button>
+      <button class="icon-btn lb-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg></button>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
